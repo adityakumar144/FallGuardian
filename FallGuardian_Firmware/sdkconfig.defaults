@@ -1,0 +1,23 @@
+# FallGuardian ESP32 CSI Node - SDK Config Defaults
+
+# WiFi CSI
+CONFIG_ESP_WIFI_CSI_ENABLED=y
+
+# High tick rate for better timing
+CONFIG_FREERTOS_HZ=1000
+
+# Console UART baud rate - use standard 115200 for reliability
+CONFIG_ESP_CONSOLE_UART_BAUDRATE=115200
+
+# Monitor baud rate
+CONFIG_ESPTOOLPY_MONITOR_BAUD=115200
+
+# Flash size - 2MB (matches your board)
+CONFIG_ESPTOOLPY_FLASHSIZE_2MB=y
+
+# Disable task watchdog to prevent false triggers during heavy CSI output
+CONFIG_ESP_TASK_WDT_EN=n
+
+# Partition table for 2MB flash
+CONFIG_PARTITION_TABLE_CUSTOM=n
+CONFIG_PARTITION_TABLE_SINGLE_APP=y
